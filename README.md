@@ -26,6 +26,10 @@ mise exec -- uv run get-raw <url> -o ~/Downloads
   ```
   https://podcasts.apple.com/us/podcast/.../id{podcast_id}?i={episode_id}
   ```
+- **小宇宙 FM (Xiaoyuzhou)** — download podcast episodes by URL
+  ```
+  https://www.xiaoyuzhoufm.com/episode/{episode_id}
+  ```
 
 ## Adding New Sources
 

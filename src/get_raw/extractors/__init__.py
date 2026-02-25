@@ -1,8 +1,10 @@
 from get_raw.extractors.apple_podcast import ApplePodcastExtractor
 from get_raw.extractors.base import BaseExtractor
+from get_raw.extractors.xiaoyuzhou import XiaoyuzhouExtractor
 
 _EXTRACTORS: list[type[BaseExtractor]] = [
     ApplePodcastExtractor,
+    XiaoyuzhouExtractor,
 ]
 
 
