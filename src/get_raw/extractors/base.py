@@ -9,6 +9,7 @@ class MediaItem:
     filename: str
     title: str
     media_type: str
+    content: str | None = None
 
 
 class BaseExtractor(ABC):

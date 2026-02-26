@@ -10,6 +10,10 @@ def download(item: MediaItem, output_dir: Path) -> Path:
     output_dir.mkdir(parents=True, exist_ok=True)
     dest = output_dir / item.filename
 
+    if item.content is not None:
+        dest.write_text(item.content, encoding="utf-8")
+        return dest
+
     with httpx.stream("GET", item.url, follow_redirects=True) as resp:
         resp.raise_for_status()
         total = int(resp.headers.get("content-length", 0))
